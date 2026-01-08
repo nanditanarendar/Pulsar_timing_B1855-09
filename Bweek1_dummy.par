@@ -1,0 +1,19 @@
+PSR              B1855+09
+RAJ              18:57:36.390845   1
+DECJ             +09:43:17.29123   1
+F0    186.49408  1
+PEPOCH 55631                 0     
+DM               13.31
+EPHEM               DE436
+CLK                 TT(BIPM2017)                    
+UNITS               TDB
+TIMEEPH             FB90                              
+BINARY            ELL1    
+A1   9.23   1   
+PB       12.327  1    
+TASC       55630.5  1         
+EPS1         0  0        
+EPS2          0  0        
+# Converted by make_release.py on Thu Aug  8 16:24:17 2019 by pdemores
+# Original filename: 'B1855+09/B1855+09.working.par'
+# Ran additional tempo iteration

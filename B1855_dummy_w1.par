@@ -1,0 +1,40 @@
+PSR              B1855+09
+F0    186.4940812354548996  1  0.0000000000047889
+F1     -6.204791865029D-16  1  2.855227959554D-20
+DM               13.313704
+EPHEM               DE436
+ECL                 IERS2010
+CLK                 TT(BIPM2017)                    
+UNITS               TDB
+TIMEEPH             FB90
+T2CMETHOD           TEMPO
+CORRECT_TROPOSPHERE N
+PLANET_SHAPIRO      N
+DILATEFREQ          N
+INFO -f                              
+BINARY            ELL1    
+A1   9.231780114   1   0.000000179
+PB       12.22717129153275  1    0.00000000015598
+TASC       55631.710921359  1         0.000000018
+EPS1         -0.0000215485  1        0.0000000195
+EPS2          0.0000024310  1        0.0000000128
+SINI              0.999100  1            0.000207
+M2                0.254144  1            0.010070
+RNAMP         0.53630D-01
+RNIDX            -3.42391
+T2EFAC -f 430_ASP   1.150
+T2EFAC -f 430_PUPPI   1.042
+T2EFAC -f L-wide_ASP   1.073
+T2EFAC -f L-wide_PUPPI   1.244
+T2EQUAD -f 430_ASP   0.08167
+T2EQUAD -f 430_PUPPI   0.51805
+T2EQUAD -f L-wide_ASP   0.31293
+T2EQUAD -f L-wide_PUPPI   0.01050
+ECORR -f 430_ASP   0.00318
+ECORR -f 430_PUPPI   1.83365
+ECORR -f L-wide_ASP   0.83016
+ECORR -f L-wide_PUPPI   0.25126
+JUMP -fe L-wide      -0.000020230  1       0.000004445
+# Converted by make_release.py on Thu Aug  8 16:24:17 2019 by pdemores
+# Original filename: 'B1855+09/B1855+09.working.par'
+# Ran additional tempo iteration
